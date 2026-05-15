@@ -1,0 +1,12 @@
+# ===================== 本地配置（不提交到 GitHub）=====================
+# 复制此文件为 config_local.py，填入你的 API Key
+
+# Baostock（默认启用，无需 Key）
+BAOSTOCK_ENABLED = True
+
+# Tushare Pro Token（可选，https://tushare.pro/register）
+TUSHARE_TOKEN = ""
+
+# Twelve Data API Key（可选，https://twelvedata.com/apikey）
+TWELVEDATA_KEY = ""
+# ============================================================================

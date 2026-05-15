@@ -1,0 +1,9 @@
+*.pyc
+__pycache__/
+*.csv
+*.png
+*.html
+.env
+config_local.py
+results/
+data/
